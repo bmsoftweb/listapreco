@@ -137,11 +137,11 @@ export const LoginView: React.FC<LoginViewProps> = ({ onLoginSuccess }) => {
 
         <div className="flex-1 flex flex-col justify-center">
           <h1 className="text-6xl font-black leading-[0.95] tracking-tight text-stone-900 dark:text-white">
-            Preço de<br />
-            <span className="text-marca-600 dark:text-marca-400">Venda</span>
+            Lista de<br />
+            <span className="text-marca-600 dark:text-marca-400">Preços</span>
           </h1>
           <p className="mt-4 text-sm font-medium max-w-xs text-stone-500 dark:text-stone-400">
-            Custo da última compra, IPI, frete e markup.
+            Preços, estoque e fotos dos produtos na palma da mão.
           </p>
         </div>
       </div>
@@ -205,7 +205,6 @@ export const LoginView: React.FC<LoginViewProps> = ({ onLoginSuccess }) => {
                   }}
                   onFocus={(e) => e.target.select()}
                   className={`${INPUT} pl-11 pr-10`}
-                  placeholder="token (X-API-Key) do seu servidor"
                 />
                 <button
                   type="button"
@@ -236,7 +235,6 @@ export const LoginView: React.FC<LoginViewProps> = ({ onLoginSuccess }) => {
                   }}
                   onFocus={(e) => e.target.select()}
                   className={`${INPUT} pl-11`}
-                  placeholder="admin (ou em branco)"
                 />
               </div>
             </div>
@@ -258,7 +256,6 @@ export const LoginView: React.FC<LoginViewProps> = ({ onLoginSuccess }) => {
                   }}
                   onFocus={(e) => e.target.select()}
                   className={`${INPUT} pl-11 pr-10`}
-                  placeholder="••••••••"
                 />
                 <button
                   type="button"

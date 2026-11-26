@@ -58,6 +58,10 @@ dist\            (gerada pelo build, vai junto)
 
 ## Histórico
 
+### 1.0.1
+- Login: título "Lista de Preços" no lugar de "Preço de Venda", frase do painel trocada e sem os textos
+  de ajuda dentro dos campos (token, usuário e senha).
+
 ### 1.0.0
 - Primeira versão, a partir do CalcPV-CTM 1.0.5, só com a tela **Lista Preços**: busca, filtros de
   marca e classe, catálogo com fotos e lista de preços, detalhe com fotos, estoque disponível.
